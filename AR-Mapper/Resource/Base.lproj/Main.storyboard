@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24412" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="nav-map-controller">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24405"/>
+        <capability name="Map view configurations" minToolsVersion="14.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Navigation Controller-->
+        <scene sceneID="nav-scene">
+            <objects>
+                <navigationController id="nav-map-controller" sceneMemberID="viewController">
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="nav-bar">
+                        <rect key="frame" x="0.0" y="59" width="393" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <connections>
+                        <segue destination="BYZ-38-t0r" kind="relationship" relationship="rootViewController" id="nav-to-map"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="nav-first-responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-700" y="1.4084507042253522"/>
+        </scene>
+        <!--Map View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController storyboardIdentifier="MapViewController" id="BYZ-38-t0r" customClass="MapViewController" customModule="AR_Mapper" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <mapView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleAspectFill" translatesAutoresizingMaskIntoConstraints="NO" id="42E-xC-5IY">
+                                <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                                <standardMapConfiguration key="preferredConfiguration"/>
+                            </mapView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="42E-xC-5IY" firstAttribute="bottom" secondItem="6Tk-OE-BBY" secondAttribute="bottom" id="map-bottom"/>
+                            <constraint firstItem="42E-xC-5IY" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" id="map-leading"/>
+                            <constraint firstItem="42E-xC-5IY" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" id="map-top"/>
+                            <constraint firstItem="42E-xC-5IY" firstAttribute="trailing" secondItem="6Tk-OE-BBY" secondAttribute="trailing" id="map-trailing"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="map-nav-item"/>
+                    <connections>
+                        <outlet property="mapView" destination="42E-xC-5IY" id="0TK-JJ-4al"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="17.557251908396946" y="1.4084507042253522"/>
+        </scene>
+        <!--Create Experience View Controller-->
+        <scene sceneID="jMI-uI-B5q">
+            <objects>
+                <viewController storyboardIdentifier="CreateExperienceViewController" useStoryboardIdentifierAsRestorationIdentifier="YES" id="gKH-bz-axX" customClass="CreateExperienceViewController" customModule="AR_Mapper" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Aa4-Yr-rBo">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="TG5-Cj-H8Y">
+                                <rect key="frame" x="50" y="138" width="293" height="34"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="34" id="tf-height"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits"/>
+                            </textField>
+                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="si5-xX-kvw">
+                                <rect key="frame" x="50" y="192" width="293" height="128"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="128" id="tv-height"/>
+                                </constraints>
+                                <string key="text">Lorem ipsum dolor sit er elit lamet, consectetaur cillium adipisicing pecu, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Nam liber te conscient to factor tum poen legum odioque civiuda.</string>
+                                <color key="textColor" systemColor="labelColor"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                            </textView>
+                            <imageView clipsSubviews="YES" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="z3S-Ur-0ol">
+                                <rect key="frame" x="50" y="340" width="293" height="128"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="128" id="img-height"/>
+                                </constraints>
+                            </imageView>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="WMx-cA-xgp">
+                                <rect key="frame" x="166" y="508" width="61" height="39"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="39" id="save-height"/>
+                                </constraints>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled" title="Save"/>
+                                <connections>
+                                    <action selector="saveTapped" destination="gKH-bz-axX" eventType="touchUpInside" id="save-action"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="JtW-ve-Xkt"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="z3S-Ur-0ol" firstAttribute="leading" secondItem="JtW-ve-Xkt" secondAttribute="leading" constant="50" id="img-leading"/>
+                            <constraint firstItem="z3S-Ur-0ol" firstAttribute="top" secondItem="si5-xX-kvw" secondAttribute="bottom" constant="20" id="img-top"/>
+                            <constraint firstItem="z3S-Ur-0ol" firstAttribute="trailing" secondItem="JtW-ve-Xkt" secondAttribute="trailing" constant="-50" id="img-trailing"/>
+                            <constraint firstItem="WMx-cA-xgp" firstAttribute="centerX" secondItem="Aa4-Yr-rBo" secondAttribute="centerX" id="save-centerX"/>
+                            <constraint firstItem="WMx-cA-xgp" firstAttribute="top" secondItem="z3S-Ur-0ol" secondAttribute="bottom" constant="40" id="save-top"/>
+                            <constraint firstItem="TG5-Cj-H8Y" firstAttribute="leading" secondItem="JtW-ve-Xkt" secondAttribute="leading" constant="50" id="tf-leading"/>
+                            <constraint firstItem="TG5-Cj-H8Y" firstAttribute="top" secondItem="JtW-ve-Xkt" secondAttribute="top" constant="20" id="tf-top"/>
+                            <constraint firstItem="TG5-Cj-H8Y" firstAttribute="trailing" secondItem="JtW-ve-Xkt" secondAttribute="trailing" constant="-50" id="tf-trailing"/>
+                            <constraint firstItem="si5-xX-kvw" firstAttribute="leading" secondItem="JtW-ve-Xkt" secondAttribute="leading" constant="50" id="tv-leading"/>
+                            <constraint firstItem="si5-xX-kvw" firstAttribute="top" secondItem="TG5-Cj-H8Y" secondAttribute="bottom" constant="20" id="tv-top"/>
+                            <constraint firstItem="si5-xX-kvw" firstAttribute="trailing" secondItem="JtW-ve-Xkt" secondAttribute="trailing" constant="-50" id="tv-trailing"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="descriptionTextView" destination="si5-xX-kvw" id="5vA-CC-bQq"/>
+                        <outlet property="saveButton" destination="WMx-cA-xgp" id="C68-aj-mpa"/>
+                        <outlet property="selectedImageView" destination="z3S-Ur-0ol" id="mai-2V-LAh"/>
+                        <outlet property="titleTextField" destination="TG5-Cj-H8Y" id="got-Ut-ejm"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Fme-jM-doC" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="740" y="223"/>
+        </scene>
+        <!--View Controller-->
+        <scene sceneID="8fa-h1-mM7">
+            <objects>
+                <viewController storyboardIdentifier="ARViewController" useStoryboardIdentifierAsRestorationIdentifier="YES" id="9Va-hc-KLK" customClass="ARViewController" customModule="AR_Mapper" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="ZxJ-H3-q5J">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="bt6-kw-Z8x"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Bod-Ng-PIv" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1482" y="-33"/>
+        </scene>
+    </scenes>
+    <resources>
+        <systemColor name="labelColor">
+            <color white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
